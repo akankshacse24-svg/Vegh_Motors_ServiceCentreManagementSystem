@@ -1,0 +1,1 @@
+export default function Loading(){return <section className="section"><div className="container"><div className="animate-pulse h-10 bg-gray-200 rounded-xl w-1/2"/><div className="animate-pulse h-5 bg-gray-200 rounded-xl w-3/4 mt-4"/><div className="grid-auto mt-10">{[1,2,3,4].map(x=><div key={x} className="h-48 bg-gray-200 rounded-2xl"/>)}</div></div></section>}

@@ -1,0 +1,1 @@
+export default function SectionTitle({eyebrow,title,children}:{eyebrow?:string;title:string;children?:React.ReactNode}){return <div className="max-w-2xl"><div className="eyebrow">{eyebrow}</div><h2 className="display text-3xl sm:text-4xl font-bold mt-2">{title}</h2>{children&&<p className="text-gray-600 mt-4 leading-7">{children}</p>}</div>}

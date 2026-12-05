@@ -1,0 +1,1 @@
+export default function Policy({title,children}:{title:string;children:React.ReactNode}){return <section className="section"><div className="container max-w-3xl prose"><div className="eyebrow">Legal</div><h1 className="display text-4xl font-bold mt-2">{title}</h1>{children}</div></section>}

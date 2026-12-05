@@ -1,0 +1,1 @@
+import type {MetadataRoute} from 'next';export default function sitemap():MetadataRoute.Sitemap{const base=process.env.NEXT_PUBLIC_SITE_URL||'http://localhost:3000';return['','services','book','status','about','gallery','faq','contact','privacy','terms','cancellation'].map(x=>({url:`${base}/${x}`,lastModified:new Date()}))}
